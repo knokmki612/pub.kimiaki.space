@@ -1,5 +1,8 @@
 # pub.kimiaki.space
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. [pub.kimiaki.space](https://pub.kimiaki.space) is still running, but not with this setup: it has moved off Cloud Run. The contents below are kept for reference only.
+
 Running [GoToSocial](https://github.com/superseriousbusiness/gotosocial) on [Cloud Run](https://cloud.google.com/run).
 
 ## Environment or Substitution Variables
