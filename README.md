@@ -1,5 +1,10 @@
 # pub.kimiaki.space
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. [pub.kimiaki.space](https://pub.kimiaki.space) is still running, but not with this setup: it has moved off Cloud Run. The contents below are kept for reference only.
+>
+> GoToSocial is slow to start and is best run as a long-lived process. Cloud Run can do that with always-on CPU (instance-based billing) and at least one minimum instance, but it costs more than renting a small VPS.
+
 Running [GoToSocial](https://github.com/superseriousbusiness/gotosocial) on [Cloud Run](https://cloud.google.com/run).
 
 ## Environment or Substitution Variables
